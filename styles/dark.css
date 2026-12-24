@@ -1,4 +1,3 @@
-
 :root.theme-dark {
   --accent-color: #ff0070;
   --bg-color: #000028;
@@ -17,4 +16,20 @@
 
 .theme-dark .header__rec {
   display: block;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --accent-color: #ff0070;
+    --bg-color: #000028;
+    --text-color: #f1b2ce;
+    --title-color: #db00ff;
+    --bg-image: url('../images/cover-image-dark.png');
+    --button-color: #ff0070;
+    --button-hover-border: rgb(255 0 112 / 0.4);
+  }
+
+  .header__rec {
+    display: block;
+  }
 }
