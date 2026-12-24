@@ -1,3 +1,4 @@
+/* styles/style.css */
 .page {
   min-block-size: 100dvh;
   color: var(--text-color, #f1b2ce);
@@ -189,7 +190,6 @@
   display: block;
   inline-size: 100%;
   block-size: 100%;
-  min-block-size: 100%;
   object-fit: cover;
   object-position: center;
 }
